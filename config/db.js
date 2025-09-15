@@ -3,9 +3,9 @@ import config from './config.js'
 
 const connectDB = async () =>{
     try {
-        await mongoose.connect(config.db.uri);
+        const conn = await mongoose.connect(config.db.uri);
         console.log(`MongoDB Connected: ${conn.connection.host}`);
-    } catch (error) {
+    } catch (err) {
         console.error("MongoDB Connection Error:", err.message);
         process.exit(1);
     }
