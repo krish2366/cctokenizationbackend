@@ -1,6 +1,7 @@
 import Project from "../models/Project.js";
 
 /**
+ * ye use krni hai
  * @desc Create a new project
  * @route POST /api/projects
  */
@@ -122,6 +123,7 @@ export const getProjects = async (req, res) => {
 };
 
 /**
+ * ye use krni hai
  * @desc Get single project by ID
  * @route GET /api/projects/:id
  */
@@ -153,6 +155,7 @@ export const getMyProjects = async (req, res) => {
 };
 
 /**
+ * ye use krni hai
  * @desc Verify a project (only auditor)
  * @route PATCH /api/projects/:id/verify
  */
@@ -185,6 +188,7 @@ export const verifyProject = async (req, res) => {
 };
 
 /**
+ * ye use krni hai
  * @desc Get marketplace projects (only verified)
  * @route GET /api/projects/marketplace
  */
