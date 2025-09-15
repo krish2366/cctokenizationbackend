@@ -13,6 +13,7 @@ const projectSchema = new mongoose.Schema(
       ref: "User",
       required: true,
     },
+    ownerAddress:{ type: String }, // wallet address of owner
 
     // Verification
     verified: { type: Boolean, default: false },
