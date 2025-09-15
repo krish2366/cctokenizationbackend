@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 import config from "../config/config.js";
-import User from "../models/userModel.js";
+import User from "../models/User.js";
 
 export const isUser = async (req, res, next) => {
   const token =

@@ -7,6 +7,7 @@ import config from './config/config.js';
 import connectDB from './config/db.js';
 
 import authRoutes from './routes/authRoutes.js';
+import projectRoutes from './routes/projectRoutes.js';
 
 const app = express();
 
@@ -24,6 +25,7 @@ connectDB();
 
 // Routes
 app.use('/api/auth', authRoutes);
+app.use('/api/project', projectRoutes);
 
 // Server start
 const port = config.port || 5000;
