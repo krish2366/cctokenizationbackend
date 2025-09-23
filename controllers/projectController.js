@@ -1,7 +1,7 @@
 import Project from "../models/Project.js";
 
 /**
- * ye use krni hai
+ * ye use krni hai (done)
  * @desc Create a new project
  * @route POST /api/projects
  */
@@ -188,13 +188,32 @@ export const verifyProject = async (req, res) => {
 };
 
 /**
- * ye use krni hai
+ * ye use krni hai  (done )
  * @desc Get marketplace projects (only verified)
- * @route GET /api/projects/marketplace
+ * @route GET /api/project/marketplace
  */
 export const getMarketplaceProjects = async (req, res) => {
   try {
     let query = { verified: true };
+    const projects = await Project.find(query)
+    // .populate("owner", "name email");
+    res.json(projects);
+  } catch (error) {
+    res
+      .status(500)
+      .json({ message: "Error fetching marketplace projects", error });
+  }
+};
+
+
+/**
+ * ye use krni hai  (done )
+ * @desc Get marketplace projects (only verified)
+ * @route GET /api/project/projectsToVerify
+ */
+export const getProjectsToVerify = async (req, res) => {
+  try {
+    let query = { verified: false };
     const projects = await Project.find(query)
     // .populate("owner", "name email");
     res.json(projects);

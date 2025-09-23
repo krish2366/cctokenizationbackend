@@ -9,6 +9,7 @@ import {
   verifyProject,
   getMarketplaceProjects,
   updateProjectCredits,
+  getProjectsToVerify,
 } from "../controllers/projectController.js";
 
 import { isUser } from "../middlewares/authMiddleware.js"; // authentication
@@ -33,5 +34,7 @@ router.patch("/:id/verify", isUser, adminOrAuditor, verifyProject);
 router.get("/marketplace", getMarketplaceProjects);
 
 router.patch("/:id/credits", isUser, updateProjectCredits);
+
+router.get("/projectsToVerify",getProjectsToVerify)
 
 export default router;
