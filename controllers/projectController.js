@@ -195,7 +195,8 @@ export const verifyProject = async (req, res) => {
 export const getMarketplaceProjects = async (req, res) => {
   try {
     let query = { verified: true };
-    const projects = await Project.find(query).populate("owner", "name email");
+    const projects = await Project.find(query)
+    // .populate("owner", "name email");
     res.json(projects);
   } catch (error) {
     res

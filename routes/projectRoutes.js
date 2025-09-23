@@ -24,13 +24,13 @@ router.delete("/:id", isUser, deleteProject);
 
 router.get("/", getProjects);
 
-router.get("/:id", getProjectById);
+router.get("/getIndividualProject/:id", getProjectById);
 
 router.get("/my/projects", isUser, getMyProjects);
 
 router.patch("/:id/verify", isUser, adminOrAuditor, verifyProject);
 
-router.get("/marketplace/list", getMarketplaceProjects);
+router.get("/marketplace", getMarketplaceProjects);
 
 router.patch("/:id/credits", isUser, updateProjectCredits);
 
